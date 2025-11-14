@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The World of Travel and Tourism</title>
+    <style>
+        body {
+            font-family: 'Verdana', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            color: #fff;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffe600;
+        }
+
+        h2 {
+            color: #ffdd59;
+            margin-top: 30px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+
+        a {
+            color: #ffd700;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .alert-btn {
+            display: block;
+            margin: 30px auto;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            background-color: #ff6f61;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .alert-btn:hover {
+            background-color: #ff8364;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>The World of Travel and Tourism</h1>
+
+        <h2>Introduction</h2>
+        <p>
+            Travel and tourism open doors to new cultures, experiences, and adventures. 
+            Exploring different countries and cities allows people to broaden their horizons, 
+            understand diverse traditions, and create unforgettable memories.
+        </p>
+
+        <h2>Benefits of Traveling</h2>
+        <p>
+            Traveling promotes personal growth, reduces stress, and enhances creativity. 
+            It helps individuals connect with people from different backgrounds and gain a deeper 
+            appreciation for the world around them.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Travel Tourism">
+
+        <h2>Learn More</h2>
+        <p>
+            For travel guides, tips, and destination ideas, visit 
+            <a href="https://www.lonelyplanet.com/" target="_blank">Lonely Planet</a>.
+        </p>
+
+        <button class="alert-btn" onclick="showAlert()">Click for Travel Tip</button>
+    </div>
+
+    <script>
+        function showAlert() {
+            alert("Travel tip: Always pack light and carry a reusable water bottle!");
+        }
+    </script>
+</body>
+</html>
